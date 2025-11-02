@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Survey Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <form id="survey-form">
+    <h1 id="title">Survey Form</h1>
+  <p id="description">Thank you for considering us:</p>
+  <label for="name" id="name-label">Name </label>
+  <input id="name" type="text" placeholder="Jack Hamna" required/>
+  </br>
+  <label for="email" id="email-label">email</label>
+  <input id="email"type="email" placeholder="JackYusuf@gmail.com" required/>
+  </br>
+  <label for="number" id="number-label">Age</label>
+  <input id="number" type="number" min="20" max="60" placeholder="30"/>
+  </br>
+  <label for="dropdown">Which option best describes your current role?:</label>
+  <select id="dropdown" name="role">
+    <option value="">--Select an option--</option>
+    <option value="Student">Student</option>
+    <option value="Data Analyst">Data Analyst</option>
+    <option value="Human Resource">Human Resource</option>
+    <option value="Developer">Developer</option>
+  </select>
+   </br>
+   <fieldset>
+     <legend>Would you recommend us:</legend>
+   <input type="radio" id="option1" name="choice" value="1">
+  <label for="option1">Definitely</label><br>
+  <input type="radio" id="option2" name="choice" value="2">
+  <label for="option2">Maybe</label><br>
+  <input type="radio" id="option3" name="choice" value="3">
+  <label for="option3">No</label>
+  </fieldset>
+   <fieldset>
+    <legend>Where did you learn about us:</legend>
+    <label>
+      <input type="checkbox" name="preference" value="option 1"> Youtube
+    </label><br>
+    <label>
+      <input type="checkbox" name="preference" value="option2"> Instagram
+    </label><br>
+    <label>
+      <input type="checkbox" name="preference" value="option3"> Others
+    </label>
+  </fieldset>
+
+  <label for="comments">Additional Comments:</label><br>
+  <textarea id="comments" name="comments" rows="5" cols="40"></textarea><br>
+
+  <button type="submit" id="submit">Submit</button>
+  </form>
+</body>
